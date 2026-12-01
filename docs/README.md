@@ -8,7 +8,10 @@ English first, Japanese second. "Language" tells you what the document is writte
 README pages are separate; topic guides retain their existing languages.
 READMEは言語別ページです。詳細資料は各資料の既存の言語で記載しています。
 
-Latest recovery and cutover record / 最新の復旧・切替記録：[2026-11-10 ラウンジ復旧と Codex サブスク切替](kurotchi-lounge-codex-cutover-2026-11-10.ja.md)（JA）。Manual delivery, the first scheduled send/receive cycle, and a synthetic read task on Sol 6.1 high via the subscription route were verified. Actual limit exhaustion remains untested; Decision Luna API usage remains. / 手動配送・初回定期送受信とサブスク経路での架空データ読取りを確認。実上限到達は未試験、Decision の Luna API は維持。
+> **Current setup / 現在の構成（2026-12-01）:** Start with the two READMEs linked above. The NUC is an isolated security-testing sandbox and the Mac mini hosts OpenClaw. The monitoring and automation stack below is historical, not the current service inventory.
+> 現状は上のREADMEを参照してください。NUCは隔離サンドボックス、Mac miniはOpenClawのホストです。以下の監視・自動化資料は旧構成の参考資料です。
+
+Dated recovery and cutover record / 日付付きの復旧・切替記録：[2026-11-10 ラウンジ復旧と Codex サブスク切替](kurotchi-lounge-codex-cutover-2026-11-10.ja.md)（JA）。Manual delivery, the first scheduled send/receive cycle, and a synthetic read task on Sol 6.1 high via the subscription route were verified. Actual limit exhaustion remains untested; Decision Luna API usage remains. / 手動配送・初回定期送受信とサブスク経路での架空データ読取りを確認。実上限到達は未試験、Decision の Luna API は維持。
 
 Earlier improvement record / 以前の改善記録：[2026-11-09 クロッチの改善記録](kurotchi-improvements-2026-11-09.ja.md)（JA）。Verified branch push/CI and repaired lounge reception/scheduled delivery; merge approval and natural-language sharing remain under verification. / ブランチ push・CI とラウンジ受信・定期配送の修復を確認。マージ承認と自然文での状態共有は検証継続中。
 
@@ -56,13 +59,13 @@ Earlier integration record / 以前の連携記録：[2026-11-06 OpenClaw／ク�
 | [network-visibility.md](network-visibility.md) | EN + JA | Phase 1–4 scope; Phase 1–2 implementation in progress / 概要・実装中の範囲 |
 | [network-visibility-runbook.md](network-visibility-runbook.md) | JA | Implementation, offline verification and approval-dependent deployment; live display unverified / 実装・検証・適用手順（実機表示は未検証） |
 
-## Operations (current) / 運用（最新）
+## Operational references / 運用の参考資料
 
 | Doc | Language | About / 内容 |
 |---|---|---|
 | [security-collection-trial-2026-10.md](security-collection-trial-2026-10.md) | EN | Defender and Dependabot trial observations, review candidate and outstanding checks |
 | [security-operations.md](security-operations.md) | JA | Security controls, credential handling, what to do if a secret leaks / セキュリティ運用・漏えい時の対応 |
-| [security-analysis-vm.md](security-analysis-vm.md) | JA | Current VM architecture, limited results and acceptance boundaries / VMの現在構成・限定試験結果・受入れ範囲（A条件付き受入れ、B未受入れ） |
+| [security-analysis-vm.md](security-analysis-vm.md) | JA | Dated VM architecture, limited results and acceptance boundaries / 記録当時のVM構成・限定試験結果・受入れ範囲（A条件付き受入れ、B未受入れ） |
 | [ai-api-key-management.md](ai-api-key-management.md) | JA | Storing / rotating LLM API keys, cost limits. **Open WebUI is stopped, so this is parked** / APIキー管理（Open WebUI停止中のため保留） |
 | [mcp-internal-api.md](mcp-internal-api.md) | JA | MCP server design, controls, verification / MCPの設計・制御・検証 |
 | [backup-restore.md](backup-restore.md) | JA | Backup, restore test, recovery / バックアップ・復元・復旧 |
