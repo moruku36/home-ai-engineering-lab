@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="318" viewBox="0 0 920 318" role="img" aria-labelledby="title desc" font-family="Arial, Meiryo, 'Yu Gothic', sans-serif" text-anchor="middle">
+  <title id="title">ホームラボの2台の役割</title>
+  <desc id="desc">Intel NUC は仮想 NIC のない KVM ゲストを収容。Mac mini では OpenClaw のゲートウェイがローカルで稼働します。</desc>
+  <defs>
+    <linearGradient id="lid" x2="0.2" y2="1">
+      <stop stop-color="#546678"/><stop offset="1" stop-color="#253140"/>
+    </linearGradient>
+    <linearGradient id="body">
+      <stop stop-color="#192430"/><stop offset=".64" stop-color="#354353"/>
+      <stop offset=".71" stop-color="#202c3b"/><stop offset="1" stop-color="#101a25"/>
+    </linearGradient>
+    <linearGradient id="silver" x2=".9" y2=".5">
+      <stop stop-color="#becddd"/><stop offset=".55" stop-color="#f9fcff"/><stop offset="1" stop-color="#d6e0eb"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#9caec3"/><stop offset=".1" stop-color="#d0dcea"/>
+      <stop offset=".56" stop-color="#bbc9da"/><stop offset=".66" stop-color="#eff6ff"/>
+      <stop offset=".77" stop-color="#93a8be"/><stop offset="1" stop-color="#8295ad"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.1" fill="#577188" opacity=".18"/>
+    </pattern>
+    <path id="vents" d="M0 0v21m5-23v21m5-23v21m5-23v21m5-23v21m5-23v21m5-23v21m5-23v21m5-23v21m5-23v21m5-23v21" stroke="#080e17" stroke-width="2.7" stroke-linecap="round"/>
+  </defs>
+
+  <!-- The two panels describe host roles. There is no network edge. -->
+  <rect width="920" height="318" rx="18" fill="#fff"/>
+  <rect x="8" y="8" width="448" height="302" rx="13" fill="#fff5e3"/>
+  <rect x="464" y="8" width="448" height="302" rx="13" fill="#e9f4ff"/>
+  <rect x="16" y="16" width="888" height="166" fill="url(#dots)"/>
+
+  <!-- Intel NUC -->
+  <g transform="translate(232 25)" stroke-linejoin="round">
+    <ellipse cy="122" rx="122" ry="18" fill="#79451b" opacity=".08"/>
+    <path d="M-104 104 31 134 110 100 -24 74Z" fill="#79451b" opacity=".14"/>
+    <path d="M-96 92v13l18 4v-13M16 115v13l17 4v-13M88 90v15l16-6V86" fill="#121e29"/>
+    <path d="M-108 37v55q0 7 9 9l126 27q7 1 14-2l61-25q7-3 7-10V38Z" fill="url(#body)" stroke="#121e29" stroke-width="2"/>
+    <path d="M-108 39v8q0 4 9 6L26 80q8 2 16-1l61-25q6-3 6-8v-9" fill="#0e1824"/>
+    <path d="M-101 31 -37 5q6-2 15 0L101 31q16 4 2 11L41 68q-7 3-16 1L-100 42q-16-4-1-11Z" fill="url(#lid)" stroke="#162638" stroke-width="2"/>
+    <path d="M-98 39 25 66q8 2 15-1l60-25" fill="none" stroke="#8b9cad" stroke-width="1.4"/>
+    <use href="#vents" x="50" y="83"/>
+    <g transform="translate(-90 62) skewY(12)">
+      <rect width="19" height="10" rx="1.5" fill="#0b121f" stroke="#7b8895"/>
+      <rect x="25" width="19" height="10" rx="1.5" fill="#0b121f" stroke="#7b8895"/>
+      <path d="M3 4h13m12 0h13" stroke="#78baff" stroke-width="3"/>
+      <circle cx="59" cy="5" r="4.5" fill="#0a1321" stroke="#90a0ae"/>
+      <rect x="94" y="-3" width="16" height="16" rx="5" fill="#1a2430" stroke="#ffd08a" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Mac mini -->
+  <g transform="translate(688 27)">
+    <ellipse cy="119" rx="135" ry="20" fill="#133e6e" opacity=".09"/>
+    <ellipse cy="108" rx="95" ry="22" fill="#133e6e" opacity=".15"/>
+    <ellipse cy="104" rx="84" ry="20" fill="#243348"/>
+    <path d="M-122 42v40q0 11 22 16l108 23q21 5 40-3l61-25q13-6 13-15V40Z" fill="url(#rim)" stroke="#647c97" stroke-width="1.6"/>
+    <path d="M-110 31 -49 6q15-6 37-2L100 27q41 9 9 24L48 76q-18 8-40 3L-100 56q-38-9-10-25Z" fill="url(#silver)" stroke="#71859e" stroke-width="1.6"/>
+    <path d="M-104 57 7 81q23 5 42-3l62-26" fill="none" stroke="#fff" stroke-width="1.6"/>
+    <g transform="translate(-88 72) skewY(12)" fill="#243348">
+      <rect width="13" height="5.5" rx="2.75"/>
+      <rect x="23" width="13" height="5.5" rx="2.75"/>
+      <circle cx="82" cy="3" r="2.2" fill="#fff"/>
+      <circle cx="98" cy="3" r="4.5" stroke="#ecf5ff"/>
+    </g>
+  </g>
+
+  <g fill="#172b40" font-size="32" font-weight="bold">
+    <text x="232" y="211">Intel NUC</text>
+    <text x="688" y="211">Mac mini</text>
+  </g>
+  <g font-size="23" font-weight="bold">
+    <text x="232" y="251" fill="#8a3c06">隔離サンドボックス</text>
+    <text x="688" y="251" fill="#174f92">OpenClaw ホスト</text>
+  </g>
+  <g fill="#344960" font-size="19">
+    <text x="232" y="283">KVM ゲストは仮想 NIC なし</text>
+    <text x="688" y="283">クロッチA のローカルゲートウェイ</text>
+  </g>
+</svg>
